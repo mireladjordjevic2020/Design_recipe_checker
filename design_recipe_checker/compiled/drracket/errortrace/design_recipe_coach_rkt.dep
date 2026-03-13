@@ -1,0 +1,1 @@
+("8.10" ta6osx ("86eccf81584bd5ec58af796e2e44d583ddcc76df" . "19301bd34dd2a77c95a81161c0d968bdf44a8162") (collects #"drracket" #"private" #"drracket-errortrace-key.rkt") (collects #"racket" #"file.rkt") (collects #"racket" #"main.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"racket" #"string.rkt"))
